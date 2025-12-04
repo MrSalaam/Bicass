@@ -4,7 +4,7 @@ A modern, responsive landing page with JWT-based authentication built with Next.
 
 ##  Live Demo
 
-**Deployment URL:** [https://bicass-ten.vercel.app](https://bicass-ten.vercel.app)
+**Deployment URL:** [https://bicass.vercel.app](https://bicass.vercel.app)
 
 
 ##  Project Overview
